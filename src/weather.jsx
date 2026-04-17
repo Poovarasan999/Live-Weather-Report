@@ -94,7 +94,7 @@ function Weather() {
           <button
             type="submit"
             disabled={loading}
-            className="flex h-12 w-full items-center justify-center rounded-xl bg-gradient-to-r from-sky-500 to-cyan-500 text-sm font-semibold text-white shadow-[0_10px_20px_rgba(2,132,199,0.3)] transition-all duration-200 hover:-translate-y-px hover:shadow-[0_14px_24px_rgba(2,132,199,0.34)] disabled:cursor-not-allowed disabled:opacity-70"
+            className="flex h-12 w-full cursor-pointer items-center justify-center rounded-xl bg-gradient-to-r from-sky-500 to-cyan-500 text-sm font-semibold text-white shadow-[0_10px_20px_rgba(2,132,199,0.3)] transition-all duration-200 hover:-translate-y-px hover:shadow-[0_14px_24px_rgba(2,132,199,0.34)] disabled:cursor-not-allowed disabled:opacity-70"
           >
             {loading ? <span className="inline-block animate-pulseSoft">Fetching weather...</span> : 'Get Weather Report'}
           </button>

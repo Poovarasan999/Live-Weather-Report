@@ -43,7 +43,7 @@ function App() {
               <button
                 type="button"
                 onClick={() => setActivePage('weather')}
-                className="mt-5 inline-flex h-11 items-center justify-center rounded-xl bg-gradient-to-r from-sky-500 to-cyan-500 px-5 text-sm font-semibold text-white shadow-[0_10px_20px_rgba(2,132,199,0.3)] transition-all duration-200 hover:-translate-y-px hover:shadow-[0_14px_24px_rgba(2,132,199,0.34)]"
+                className="mt-5 inline-flex h-11 cursor-pointer items-center justify-center rounded-xl bg-gradient-to-r from-sky-500 to-cyan-500 px-5 text-sm font-semibold text-white shadow-[0_10px_20px_rgba(2,132,199,0.3)] transition-all duration-200 hover:-translate-y-px hover:shadow-[0_14px_24px_rgba(2,132,199,0.34)]"
               >
                 Open Weather Dashboard
               </button>
@@ -65,7 +65,7 @@ function App() {
               <button
                 type="button"
                 onClick={() => setActivePage('home')}
-                className="inline-flex h-10 items-center justify-center rounded-xl border border-sky-200 bg-white px-4 text-sm font-semibold text-sky-800 transition-colors hover:bg-sky-50"
+                className="inline-flex h-10 cursor-pointer items-center justify-center rounded-xl border border-sky-200 bg-white px-4 text-sm font-semibold text-sky-800 transition-colors hover:bg-sky-50"
               >
                 Back to Home
               </button>
